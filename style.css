@@ -1,0 +1,74 @@
+.body{
+    background-color:aliceblue;
+    color: #111827;
+}
+.logo{
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    text-decoration: none;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    border-bottom: 1px solid white;
+    padding: 24px;
+    background-color: #ffffff;
+    align-items: center;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+}
+.service{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 24px;
+    gap: 20px;
+}
+.servicecards{
+    flex: 1 1 200px;
+    padding: 24px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: burlywood;
+    text-decoration: none;
+}
+.service a{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 400px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    margin-inline:auto ;
+}
+root {
+  --primary: #1758b7;
+  --accent: #ffd52e;
+  --text: #1a1a1a;
+}
+.btn{
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease transform 0.3s ease; 
+}
+.btn :hover{
+    background-color: #0b2a6b;
+    transform: translateY(-2px);
+}
+.btn :focus-visible{
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
